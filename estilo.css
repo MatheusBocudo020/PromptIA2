@@ -32,3 +32,34 @@ dialog{background:#241d19;color:var(--ink);border:1px solid #7d5c45;border-radiu
   .hero-copy > .hero-mockup {grid-column:2;grid-row:1 / span 5;width:100%;max-width:none;margin:0;align-self:center}
   .hero-copy > .btn {justify-self:start}
 }
+
+/* Centralização da leitura em todos os tamanhos de tela. */
+body { text-align: center; }
+.kicker { justify-content: center; }
+.hero-copy > .lead { margin-inline: auto; }
+.hero-copy > .hero-mockup { margin-inline: auto; }
+.hero-copy > .btn { justify-self: center; }
+
+.stat-grid > div { justify-content: center; }
+.section-head, .story, .faq-layout, .closing {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: clamp(14px, 2vw, 25px);
+}
+.section-head > p, .story-copy { width: 100%; max-width: 650px; }
+.faq-layout > div:last-child { width: min(100%, 690px); }
+.steps li { padding-inline: 0; }
+.steps li::before { position: static; display: block; margin-bottom: 6px; }
+.steps p { max-width: 460px; margin-inline: auto; }
+.plan .checklist li { padding-left: 0; }
+.checklist li::before { position: static; display: inline-block; margin-right: .5em; }
+.guarantee { flex-direction: column; align-items: center; gap: 14px; }
+.guarantee p { max-width: 640px; }
+.faq summary, .faq details p { padding-inline: 35px; }
+dialog .kicker { padding-inline: 26px; }
+dialog h2 { margin-inline: 0; }
+
+@media (min-width: 721px) {
+  .hero-copy > * { justify-self: center; }
+}
